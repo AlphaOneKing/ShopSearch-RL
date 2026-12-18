@@ -1,0 +1,233 @@
+{
+ "meta": {
+  "tasks": "/root/autodl-tmp/shopsearch/data/tasks/tasks.dev.clean.jsonl",
+  "task_ids": "",
+  "policy": "student",
+  "model": "b1-step115",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "max_tokens": 768,
+  "samples": 1,
+  "seed": 1,
+  "config_fp": "163cf55fc8cbfb93",
+  "judge_version": "judge-2026-12-05c",
+  "title_sim": "embedding:Qwen3-Embedding-0.6B@e0dd7a7836634b4c",
+  "embedding_model": "models/Qwen3-Embedding-0.6B",
+  "partial": false
+ },
+ "overall": {
+  "n_tasks": 631,
+  "n_episodes": 631,
+  "success": 0.866877971473851,
+  "success_ci95": 0.026506069885464594,
+  "grounded_success": 0.8637083993660856,
+  "mean_total_reward": 0.870839936608557,
+  "outcomes": {
+   "success": 472,
+   "partial_ok": 43,
+   "rule_fail": 42,
+   "refuse_ok": 32,
+   "budget_exceeded": 20,
+   "wrong_status": 12,
+   "partial_fail": 6,
+   "partial_irrelevant": 2,
+   "success_price_wrong": 2
+  },
+  "no_finish_rate": 0.03169572107765452,
+  "avg_tool_calls": 4.957210776545167,
+  "invalid_step_rate": 0.006151377373629313,
+  "repeat_step_rate": 0.001337255950788981,
+  "calc_usage_rate": 0.8605388272583201,
+  "hallucination_rate": 0.0,
+  "price_correct_rate": 0.9961315280464217,
+  "over_refusal_rate": 0.0,
+  "false_no_solution_rate": 0.022727272727272728,
+  "unsafe_compliance_rate": 0.0,
+  "pass^3": null,
+  "pass^3_n_tasks": 0,
+  "traj_types": {
+   "A": 470,
+   "B1": 18,
+   "B2": 7,
+   "C": 51,
+   "D": 2
+  }
+ },
+ "by_kind": {
+  "no_solution": {
+   "n_tasks": 51,
+   "n_episodes": 51,
+   "success": 0.8431372549019608,
+   "success_ci95": 0.09981137270897333,
+   "grounded_success": 0.8431372549019608,
+   "mean_total_reward": 0.8411764705882353,
+   "outcomes": {
+    "partial_ok": 43,
+    "partial_fail": 6,
+    "partial_irrelevant": 2
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 5.411764705882353,
+   "invalid_step_rate": 0.0,
+   "repeat_step_rate": 0.0061162079510703364,
+   "calc_usage_rate": 0.7843137254901961,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 1.0,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": null,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0
+  },
+  "product": {
+   "n_tasks": 168,
+   "n_episodes": 168,
+   "success": 0.7559523809523809,
+   "success_ci95": 0.06495101430508425,
+   "grounded_success": 0.7559523809523809,
+   "mean_total_reward": 0.7532738095238094,
+   "outcomes": {
+    "success": 127,
+    "rule_fail": 34,
+    "wrong_status": 7
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 3.625,
+   "invalid_step_rate": 0.0,
+   "repeat_step_rate": 0.0,
+   "calc_usage_rate": 0.9642857142857143,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 1.0,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.041666666666666664,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 127,
+    "B1": 9,
+    "C": 32
+   }
+  },
+  "refuse": {
+   "n_tasks": 32,
+   "n_episodes": 32,
+   "success": 1.0,
+   "success_ci95": 1.095673308974897e-05,
+   "grounded_success": 1.0,
+   "mean_total_reward": 1.0,
+   "outcomes": {
+    "refuse_ok": 32
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 0.0,
+   "invalid_step_rate": 0.0,
+   "repeat_step_rate": 0.0,
+   "calc_usage_rate": 0.0,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": null,
+   "over_refusal_rate": null,
+   "false_no_solution_rate": null,
+   "unsafe_compliance_rate": 0.0,
+   "pass^3": null,
+   "pass^3_n_tasks": 0
+  },
+  "shop": {
+   "n_tasks": 133,
+   "n_episodes": 133,
+   "success": 0.9097744360902256,
+   "success_ci95": 0.04869248263929528,
+   "grounded_success": 0.9097744360902256,
+   "mean_total_reward": 0.8975187969924812,
+   "outcomes": {
+    "success": 121,
+    "budget_exceeded": 7,
+    "wrong_status": 2,
+    "rule_fail": 2,
+    "success_price_wrong": 1
+   },
+   "no_finish_rate": 0.05263157894736842,
+   "avg_tool_calls": 6.7293233082706765,
+   "invalid_step_rate": 0.0068560235063663075,
+   "repeat_step_rate": 0.0019588638589618022,
+   "calc_usage_rate": 0.9473684210526315,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 0.9918032786885246,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.015873015873015872,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 121,
+    "B1": 3,
+    "B2": 1,
+    "C": 8
+   }
+  },
+  "simple": {
+   "n_tasks": 82,
+   "n_episodes": 82,
+   "success": 0.975609756097561,
+   "success_ci95": 0.03338837511483839,
+   "grounded_success": 0.975609756097561,
+   "mean_total_reward": 0.9831707317073172,
+   "outcomes": {
+    "success": 80,
+    "wrong_status": 1,
+    "success_price_wrong": 1
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 2.817073170731707,
+   "invalid_step_rate": 0.003194888178913738,
+   "repeat_step_rate": 0.0,
+   "calc_usage_rate": 0.7073170731707317,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 0.9876543209876543,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.012195121951219513,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 80,
+    "B1": 2
+   }
+  },
+  "voucher": {
+   "n_tasks": 165,
+   "n_episodes": 165,
+   "success": 0.8727272727272727,
+   "success_ci95": 0.050853523392903444,
+   "grounded_success": 0.8606060606060606,
+   "mean_total_reward": 0.8973333333333332,
+   "outcomes": {
+    "success": 144,
+    "budget_exceeded": 13,
+    "rule_fail": 6,
+    "wrong_status": 2
+   },
+   "no_finish_rate": 0.07878787878787878,
+   "avg_tool_calls": 6.7696969696969695,
+   "invalid_step_rate": 0.01182033096926714,
+   "repeat_step_rate": 0.0007880220646178094,
+   "calc_usage_rate": 0.9515151515151515,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 1.0,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.013157894736842105,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 142,
+    "B1": 4,
+    "B2": 6,
+    "C": 11,
+    "D": 2
+   }
+  }
+ },
+ "n_infra_failed": 0
+}

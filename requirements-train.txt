@@ -1,0 +1,5 @@
+# 服务器上跑 scripts/train_sft.py 需要的包（只写下限，具体版本跟着服务器的 CUDA 走）
+torch>=2.4            # 带 CUDA 的版本，按服务器的驱动选
+transformers>=4.51    # 4.51 起才认识 Qwen3 的模型结构
+accelerate>=1.0       # 把模型按层分到两张卡上要用
+safetensors

@@ -1,0 +1,6405 @@
+{
+ "total": 426,
+ "passed": 426,
+ "stats": {
+  "A 无过滤": [
+   69,
+   69
+  ],
+  "B 价格": [
+   72,
+   72
+  ],
+  "C 服务标签": [
+   39,
+   39
+  ],
+  "D 店内有货": [
+   50,
+   50
+  ],
+  "D 店内泛词": [
+   25,
+   25
+  ],
+  "E 店内无货": [
+   30,
+   30
+  ],
+  "E 店铺不存在": [
+   4,
+   4
+  ],
+  "E 店铺为空串": [
+   1,
+   1
+  ],
+  "F 排序": [
+   30,
+   30
+  ],
+  "G 组合": [
+   40,
+   40
+  ],
+  "H 页码边界": [
+   9,
+   9
+  ],
+  "H 页码特殊写法": [
+   6,
+   6
+  ],
+  "H 页码应报错": [
+   3,
+   3
+  ],
+  "H 缺页码": [
+   1,
+   1
+  ],
+  "H 缺查询词": [
+   1,
+   1
+  ],
+  "H 特殊查询词": [
+   15,
+   15
+  ],
+  "H 长查询+价格": [
+   1,
+   1
+  ],
+  "I 看详情": [
+   20,
+   20
+  ],
+  "I 看详情边界": [
+   8,
+   8
+  ],
+  "I 缺参数": [
+   1,
+   1
+  ],
+  "J 首页": [
+   1,
+   1
+  ]
+ },
+ "mismatches": [],
+ "rows": [
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Imitation Pearl Necklace Pearl White",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 4.422,
+   "new_s": 0.0038
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Silicone Keyboard",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7446,
+   "new_s": 0.003
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Moose Gear Flame",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.4494,
+   "new_s": 0.002
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Deoplus Tawas Powder w/Licorice Extract 50g",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.1517,
+   "new_s": 0.0048
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "GARMIN Forerunner 165",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.1093,
+   "new_s": 0.002
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Jersey Rename 303",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.4924,
+   "new_s": 0.0016
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "GARMIN Forerunner",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.0327,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "EVO Bond Super Glue",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7632,
+   "new_s": 0.0029
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Bicycle Water Bottle Holder Carbon",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.5623,
+   "new_s": 0.0052
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Hyco Chili Powder1 kilo",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.2222,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Summer Beachy Woven Straw Tote",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.1955,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Arborea Hybrid ghost crash cymbals cymbal",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.1675,
+   "new_s": 0.0016
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Bicycle Water Bottle Holder",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6831,
+   "new_s": 0.0028
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "1Pc Colorful",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.764,
+   "new_s": 0.0039
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Couple Family Blessed",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.4671,
+   "new_s": 0.0019
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Beauty Vault Rejuvenating BIG",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.0212,
+   "new_s": 0.0018
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Zozo ✨Ready Stock✨",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.6978,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Huil Womens Fashion One Band Block",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.2381,
+   "new_s": 0.0048
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Moose Gear Flame",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.324,
+   "new_s": 0.0017
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "American Retro",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5472,
+   "new_s": 0.0018
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Drop light Hanging",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6494,
+   "new_s": 0.0024
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "[4 Year Warranty]Modern Simple",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7622,
+   "new_s": 0.0049
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Casio Vintage (A130WE-7ADF)",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5858,
+   "new_s": 0.0016
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Hush-Puppies Slip-Ons Shoes",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6225,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "HONDA ADV150 V1/ ADV 160 V2",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.9527,
+   "new_s": 0.0307
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "EverToner Large Travel",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.5456,
+   "new_s": 0.0025
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "fancydream Stainless",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.9564,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "100% ORIGINAL (BMRS BUNDLE NIACINAMIDE SOAP",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.1528,
+   "new_s": 0.0034
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "ROSMAR Eau De Parfum Perfume Fragrance",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.7878,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "AMERILOCK Aluminum",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.6177,
+   "new_s": 0.0017
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Aluminum foil tape heavy-duty heat-resistant insulating",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.2357,
+   "new_s": 0.0077
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "ROCKBROS Motorcycle Full Gloves Protective Anti-slip",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.277,
+   "new_s": 0.0087
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Fuel Injector",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.3531,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "FAKE TAXI INSPIRED",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.3961,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "12+2pcs Princess Aurora Sleeping",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 4.1394,
+   "new_s": 0.0308
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "PMShop Honda Click",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.8008,
+   "new_s": 0.0029
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "BC Anime Howls",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.0543,
+   "new_s": 0.002
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Tiltil Mitil bird",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.2721,
+   "new_s": 0.002
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "PlusCase for",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.0581,
+   "new_s": 0.0032
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "🦋VEVE Korean Plain Knit",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.0889,
+   "new_s": 0.0031
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "【Buy 1 take 10】999999Pa Cordless",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7147,
+   "new_s": 0.0041
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "PlusCase for Infinix Note 50 Pro+",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.712,
+   "new_s": 0.0032
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "Nike Mens",
+    "page": 3
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.8792,
+   "new_s": 0.0027
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "12+2pcs Princess Aurora Sleeping Beauty",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.5321,
+   "new_s": 0.007
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "ROSMAR Eau De Parfum Perfume",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.1714,
+   "new_s": 0.0024
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "case",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 4.2762,
+   "new_s": 0.0041
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.3717,
+   "new_s": 0.0037
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "dress",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.3159,
+   "new_s": 0.0019
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "women dress summer",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.2074,
+   "new_s": 0.0029
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.366,
+   "new_s": 0.0024
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "shoes men",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8761,
+   "new_s": 0.0027
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "bag",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.0185,
+   "new_s": 0.0024
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "watch",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5901,
+   "new_s": 0.0017
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "toy",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.3517,
+   "new_s": 0.0064
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "usb cable",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 5.2648,
+   "new_s": 0.0076
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "t shirt",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 4.211,
+   "new_s": 0.006
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "cover",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.3613,
+   "new_s": 0.0042
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "set",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.8195,
+   "new_s": 0.0031
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "black",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.0316,
+   "new_s": 0.0034
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "for",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0047,
+   "new_s": 0.0018
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "1",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.9583,
+   "new_s": 0.0026
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.6517,
+   "new_s": 0.0033
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "wireless bluetooth earphones",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.3767,
+   "new_s": 0.0028
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "stainless steel water bottle",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.2072,
+   "new_s": 0.0035
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "car seat cover",
+    "page": 2
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.1117,
+   "new_s": 0.0028
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "hair clip",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6347,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "kids",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8256,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "mini",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6202,
+   "new_s": 0.0019
+  },
+  {
+   "cat": "A 无过滤",
+   "path": "/find_product",
+   "params": {
+    "q": "new 2023",
+    "page": 5
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.0972,
+   "new_s": 0.0076
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "kids",
+    "page": 1,
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7676,
+   "new_s": 0.0069
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Naruto ID Lace / Naruto",
+    "page": 2,
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.9611,
+   "new_s": 0.0049
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "dress",
+    "page": 5,
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.013,
+   "new_s": 0.0046
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Light Blue",
+    "page": 5,
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7298,
+   "new_s": 0.0097
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "PatPat Family Matching",
+    "page": 1,
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5041,
+   "new_s": 0.0065
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Tolsen Carbon Steel Pointed Cold",
+    "page": 2,
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.5985,
+   "new_s": 0.0182
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "bbox Bento",
+    "page": 1,
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.1567,
+   "new_s": 0.0047
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "[CHYIN] Water",
+    "page": 1,
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.6216,
+   "new_s": 0.0066
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 2,
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.9248,
+   "new_s": 0.2083
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "new 2023",
+    "page": 5,
+    "price": "-300"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.4524,
+   "new_s": 0.0062
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "RCB Dual Absorber V Series",
+    "page": 2,
+    "price": "-300"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7067,
+   "new_s": 0.0081
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Beauty Vault",
+    "page": 2,
+    "price": "-300"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5063,
+   "new_s": 0.0044
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "T Shirt",
+    "page": 2,
+    "price": "50-50.5"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.9959,
+   "new_s": 0.0679
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Pastel Color Terno Tieside",
+    "page": 2,
+    "price": "50-50.5"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7998,
+   "new_s": 0.1056
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "shoes men",
+    "page": 2,
+    "price": "50-50.5"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.3406,
+   "new_s": 0.1143
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "fancydream Stainless",
+    "page": 5,
+    "price": "500-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.9475,
+   "new_s": 0.075
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Prothin Monohydrate Creatine Powder - SOLD",
+    "page": 5,
+    "price": "500-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.0974,
+   "new_s": 0.0391
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "wireless bluetooth earphones",
+    "page": 5,
+    "price": "500-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.115,
+   "new_s": 0.0385
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "JUICE CONTAINER",
+    "page": 2,
+    "price": " 100 - 500 "
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.7322,
+   "new_s": 0.0054
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 1,
+    "price": " 100 - 500 "
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.048,
+   "new_s": 0.0017
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Cute Cartoon",
+    "page": 1,
+    "price": " 100 - 500 "
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.1119,
+   "new_s": 0.0074
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Youll Come Back",
+    "page": 2,
+    "price": "1e2-5e2"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4185,
+   "new_s": 0.0074
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "COLOR OF THE YEAR Plain",
+    "page": 5,
+    "price": "1e2-5e2"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.1003,
+   "new_s": 0.0128
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Essential Motorcycle Hex Allen Axle Spindle",
+    "page": 2,
+    "price": "1e2-5e2"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8921,
+   "new_s": 0.006
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "HORNT 4 Booklets 110mm",
+    "page": 1,
+    "price": "abc-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6578,
+   "new_s": 0.0067
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "dress",
+    "page": 5,
+    "price": "abc-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.613,
+   "new_s": 0.0044
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "10pcs Microfiber Wax Applicator with Finger",
+    "page": 2,
+    "price": "abc-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.1614,
+   "new_s": 0.0059
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Nippon Fig + Olive Hand &",
+    "page": 1,
+    "price": "100-xyz"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.901,
+   "new_s": 0.0067
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "DEKES Feed pellet machine",
+    "page": 2,
+    "price": "100-xyz"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.7075,
+   "new_s": 0.005
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Huil Womens Fashion",
+    "page": 1,
+    "price": "100-xyz"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6006,
+   "new_s": 0.0092
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "UNIMEX PREP-OP RAZOR SINGLE-BLADE FOR MEDICAL",
+    "page": 1,
+    "price": "100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4494,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "SC SIAM CNC BODY",
+    "page": 2,
+    "price": "100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.7694,
+   "new_s": 0.0015
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "usb cable",
+    "page": 1,
+    "price": "100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.442,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 5,
+    "price": "100-200-300"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6124,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "1 set",
+    "page": 1,
+    "price": "100-200-300"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5999,
+   "new_s": 0.0039
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "kids",
+    "page": 1,
+    "price": "100-200-300"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4618,
+   "new_s": 0.002
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "for",
+    "page": 1,
+    "price": "-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0008,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "【Buy 1 take",
+    "page": 2,
+    "price": "-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5944,
+   "new_s": 0.0019
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "🦋VEVE Korean Plain Knit",
+    "page": 2,
+    "price": "-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4902,
+   "new_s": 0.0019
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Sliding Gate",
+    "page": 1,
+    "price": "0-0"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.6221,
+   "new_s": 0.0133
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "bag",
+    "page": 2,
+    "price": "0-0"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.7373,
+   "new_s": 0.0945
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 1,
+    "price": "0-0"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.1568,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "car seat cover",
+    "page": 1,
+    "price": "99.99-100.01"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.0095,
+   "new_s": 0.1242
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "set",
+    "page": 5,
+    "price": "99.99-100.01"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7183,
+   "new_s": 0.1019
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Natural False Eyelashes",
+    "page": 1,
+    "price": "99.99-100.01"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4058,
+   "new_s": 0.0432
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "City Goods Glass Bottle Juice Bottle",
+    "page": 1,
+    "price": "10000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7074,
+   "new_s": 0.0973
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Nail Fungus Treatment",
+    "page": 1,
+    "price": "10000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.2376,
+   "new_s": 0.0209
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "1",
+    "page": 5,
+    "price": "10000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.6145,
+   "new_s": 0.1454
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "hair clip",
+    "page": 1,
+    "price": "inf-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.7059,
+   "new_s": 0.0584
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 5,
+    "price": "inf-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.2379,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "DS ROUND CHOPPING BOARD/CUTTING BOARD/BUTCHER BLOCK",
+    "page": 1,
+    "price": "inf-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.119,
+   "new_s": 0.0965
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "3W COB Lawn Garden Flood",
+    "page": 1,
+    "price": "-inf"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5292,
+   "new_s": 0.0039
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "12+2pcs Princess",
+    "page": 1,
+    "price": "-inf"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5913,
+   "new_s": 0.0062
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "set",
+    "page": 1,
+    "price": "-inf"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5681,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "usb cable",
+    "page": 2,
+    "price": "1_000-2_000"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5342,
+   "new_s": 0.0637
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 1,
+    "price": "1_000-2_000"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6073,
+   "new_s": 0.0071
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Miniature Imitation Latte Coffee Magnet",
+    "page": 5,
+    "price": "1_000-2_000"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5914,
+   "new_s": 0.0049
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "cover",
+    "page": 1,
+    "price": "nan-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6637,
+   "new_s": 0.0057
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Genuine Commutator 24 Bars (Medium)",
+    "page": 1,
+    "price": "nan-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5932,
+   "new_s": 0.0065
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 2,
+    "price": "nan-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6438,
+   "new_s": 0.0006
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "set",
+    "page": 1,
+    "price": "０-１００"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4883,
+   "new_s": 0.0006
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "RC PERFUME C120 MAJESTIC BOMBSHELL",
+    "page": 5,
+    "price": "０-１００"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.3751,
+   "new_s": 0.0034
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Radiator Reservoir",
+    "page": 2,
+    "price": "０-１００"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.1381,
+   "new_s": 0.0027
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "HORNT 4 Booklets",
+    "page": 2,
+    "price": "１００-５００"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.9916,
+   "new_s": 0.0129
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "toy",
+    "page": 5,
+    "price": "１００-５００"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.2201,
+   "new_s": 0.0052
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "【Buy 1 take 10】999999Pa Cordless",
+    "page": 2,
+    "price": "１００-５００"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8631,
+   "new_s": 0.0092
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Rechargeable 6V 1A",
+    "page": 5,
+    "price": "١٠٠-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.6622,
+   "new_s": 0.0046
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Temptu Airbrush",
+    "page": 1,
+    "price": "١٠٠-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.0116,
+   "new_s": 0.001
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "fancydream Stainless",
+    "page": 2,
+    "price": "١٠٠-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5986,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "102pcs Tools Set High Quality",
+    "page": 5,
+    "price": "100．5-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6525,
+   "new_s": 0.0121
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "car seat cover",
+    "page": 5,
+    "price": "100．5-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7181,
+   "new_s": 0.0018
+  },
+  {
+   "cat": "B 价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Front or Rear Left",
+    "page": 2,
+    "price": "100．5-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7583,
+   "new_s": 0.0062
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Victory Yellow",
+    "page": 1,
+    "service": "freeShipping"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7753,
+   "new_s": 0.0079
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "women dress summer",
+    "page": 3,
+    "service": "freeShipping"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.3373,
+   "new_s": 0.0102
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Sweet Spot Sanded Carbon",
+    "page": 1,
+    "service": "freeShipping"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 8.1089,
+   "new_s": 0.0509
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "RC PERFUME C120 MAJESTIC BOMBSHELL",
+    "page": 1,
+    "service": "COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5198,
+   "new_s": 0.0049
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Tiltil Mitil bird cigarette holder filter",
+    "page": 3,
+    "service": "COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 5.5528,
+   "new_s": 0.0093
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "PD 60W",
+    "page": 1,
+    "service": "COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.2956,
+   "new_s": 0.0039
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "CFMOTO original SR250 beak headlight wind",
+    "page": 3,
+    "service": "official"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 4.3899,
+   "new_s": 0.0069
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "women dress summer",
+    "page": 1,
+    "service": "official"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.9098,
+   "new_s": 0.0104
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 1,
+    "service": "official"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.2944,
+   "new_s": 0.0067
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "EWEADN S9 Wireless",
+    "page": 3,
+    "service": "flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.3206,
+   "new_s": 0.0044
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 1,
+    "service": "flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.5614,
+   "new_s": 0.0074
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "UNIVERSAL HANDLE",
+    "page": 1,
+    "service": "flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8205,
+   "new_s": 0.0056
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "30-45CM Yoga Training Foam",
+    "page": 3,
+    "service": "official,flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.26,
+   "new_s": 0.0081
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "black",
+    "page": 1,
+    "service": "official,flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.3483,
+   "new_s": 0.0113
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Drop light Hanging Glass Pendant Light",
+    "page": 1,
+    "service": "official,flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.2711,
+   "new_s": 0.0099
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Heavy Duty Pushcart Solid Rubber Wheel",
+    "page": 3,
+    "service": "freeShipping,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.0256,
+   "new_s": 0.0089
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Nippon Fig + Olive Hand &",
+    "page": 1,
+    "service": "freeShipping,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.0338,
+   "new_s": 0.0053
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Arborea Hybrid ghost crash cymbals cymbal",
+    "page": 1,
+    "service": "freeShipping,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.1884,
+   "new_s": 0.0031
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "New Product!",
+    "page": 1,
+    "service": "freeShipping,bogus"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7746,
+   "new_s": 0.0076
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 1,
+    "service": "freeShipping,bogus"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8692,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "DXJY.PH shose",
+    "page": 1,
+    "service": "freeShipping,bogus"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 8,
+   "official_s": 0.0025,
+   "new_s": 0.0006
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Applicable to Toyota New Arrival RAV4",
+    "page": 3,
+    "service": "bogus"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6195,
+   "new_s": 0.0017
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "usb cable",
+    "page": 1,
+    "service": "bogus"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6677,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "wireless bluetooth earphones",
+    "page": 3,
+    "service": "bogus"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.8556,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "kids",
+    "page": 1,
+    "service": "COD,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5452,
+   "new_s": 0.0054
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "（Fast Delivery）2/3/4/5 Inch Stainless",
+    "page": 1,
+    "service": "COD,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.0676,
+   "new_s": 0.0171
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 3,
+    "service": "COD,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7818,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Water Drop Hair Clip Angry Emoji",
+    "page": 1,
+    "service": "official,freeShipping,COD,flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.6069,
+   "new_s": 0.1124
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "cover",
+    "page": 3,
+    "service": "official,freeShipping,COD,flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.0755,
+   "new_s": 0.1048
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "3W COB Lawn Garden Flood",
+    "page": 1,
+    "service": "official,freeShipping,COD,flashsale"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6033,
+   "new_s": 0.0388
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "new 2023",
+    "page": 1,
+    "service": " freeShipping"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7209,
+   "new_s": 0.0024
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Kemei Professional Barber",
+    "page": 1,
+    "service": " freeShipping"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5678,
+   "new_s": 0.0017
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "T-ORAS DIY Dishwashing Liquid Kit",
+    "page": 3,
+    "service": " freeShipping"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.3127,
+   "new_s": 0.003
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "watch",
+    "page": 1,
+    "service": "cod"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.5497,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 3,
+    "service": "cod"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7122,
+   "new_s": 0.0048
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "6 Pack Replacement Straws",
+    "page": 3,
+    "service": "cod"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.6746,
+   "new_s": 0.0042
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "MONQIQI 80pcs/box",
+    "page": 3,
+    "service": ","
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.4055,
+   "new_s": 0.0128
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "Krooberg Romy -",
+    "page": 1,
+    "service": ","
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.0385,
+   "new_s": 0.007
+  },
+  {
+   "cat": "C 服务标签",
+   "path": "/find_product",
+   "params": {
+    "q": "women dress summer",
+    "page": 1,
+    "service": ","
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 9.6654,
+   "new_s": 0.0325
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Plus size",
+    "page": 1,
+    "shop_id": "2566580"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 9.9681,
+   "new_s": 0.1583
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Silca BOA MATTONE Waterproof YKK",
+    "page": 1,
+    "shop_id": "4713289"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 7.9047,
+   "new_s": 0.0909
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Haakaa Nail Trimmer",
+    "page": 1,
+    "shop_id": "420665"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 1.5907,
+   "new_s": 0.0161
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "COIDO AIR COMPRESSOR TIRE",
+    "page": 1,
+    "shop_id": "3075562"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 3.9945,
+   "new_s": 0.0386
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fuguiniao Outdoor NEW Swat Boots",
+    "page": 1,
+    "shop_id": "2019326"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 5.9771,
+   "new_s": 0.2399
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "LUXUIRIA Lemongrass 1",
+    "page": 1,
+    "shop_id": "3891188"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 6.3943,
+   "new_s": 0.1386
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "DELETERIOUS66DE1 Mini Shrapnel",
+    "page": 1,
+    "shop_id": "1816363"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 5.9331,
+   "new_s": 0.126
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Original Natural Azurite",
+    "page": 1,
+    "shop_id": "1710846"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 11.4062,
+   "new_s": 0.1012
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Aisikai 250A 300A 4P",
+    "page": 1,
+    "shop_id": "357282"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 0.1049,
+   "new_s": 0.0016
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "ORIGINAL PINOY PANDIKIT 100pesos",
+    "page": 1,
+    "shop_id": "3771995"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 5.4057,
+   "new_s": 0.0632
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Tail Light",
+    "page": 1,
+    "shop_id": "4200509"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 9,
+   "official_s": 6.0137,
+   "new_s": 0.2115
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "LC Fashion",
+    "page": 1,
+    "shop_id": "3036872"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 5.751,
+   "new_s": 0.083
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "ISSEY MIYAKE",
+    "page": 1,
+    "shop_id": "1999008"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.0288,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Speed 100Pcs Set Double",
+    "page": 1,
+    "shop_id": "1806832"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 9,
+   "official_s": 5.7112,
+   "new_s": 0.1404
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "FREEZE DRIED MINI",
+    "page": 1,
+    "shop_id": "5368386"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 5.9683,
+   "new_s": 0.0742
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fuel Tank Cover for Truck",
+    "page": 1,
+    "shop_id": "3363746"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 5.7483,
+   "new_s": 0.1335
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Handmade Hardbound",
+    "page": 1,
+    "shop_id": "1823443"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 6,
+   "official_s": 0.6821,
+   "new_s": 0.0227
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "OLYMPIA ELECTRONIC CASH REGISTER",
+    "page": 1,
+    "shop_id": "3821256"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 2.1206,
+   "new_s": 0.0134
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Pen Control Training",
+    "page": 1,
+    "shop_id": "2912703"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 6.6507,
+   "new_s": 0.0717
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Cute Zipper Sanrio Silicone Character",
+    "page": 1,
+    "shop_id": "1852485"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 5.5194,
+   "new_s": 0.1237
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "YACHT Outdoor Household Animal Control",
+    "page": 1,
+    "shop_id": "1934217"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 4.8385,
+   "new_s": 0.1166
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "RJ45 Plus DC Power Extension",
+    "page": 1,
+    "shop_id": "2616401"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 5,
+   "official_s": 5.2405,
+   "new_s": 0.0907
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Replacement Foam Ear Pads Cushions",
+    "page": 1,
+    "shop_id": "509630"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 6,
+   "official_s": 5.4648,
+   "new_s": 0.0965
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fashion High Quality Women",
+    "page": 1,
+    "shop_id": "478887"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 4.9539,
+   "new_s": 0.143
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fathers day gift garland",
+    "page": 1,
+    "shop_id": "2825087"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 3.7258,
+   "new_s": 0.0515
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "AdoreFit Natural",
+    "page": 1,
+    "shop_id": "340237"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7656,
+   "new_s": 0.0593
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "DazHom BQI Glue-free False",
+    "page": 1,
+    "shop_id": "5758712"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8674,
+   "new_s": 0.091
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Abdominal Binder 10x52inches",
+    "page": 1,
+    "shop_id": "359615"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 0.1854,
+   "new_s": 0.0033
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "（Lao Lins",
+    "page": 1,
+    "shop_id": "376672"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 8,
+   "official_s": 0.0211,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "NON-STICK TITANIUM STEEL PAN",
+    "page": 1,
+    "shop_id": "3259062"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 4.4677,
+   "new_s": 0.1251
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "R-Sport Chevrolet Sonic Hatchback",
+    "page": 1,
+    "shop_id": "181712"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 4.9092,
+   "new_s": 0.082
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "1 Pair Sports",
+    "page": 1,
+    "shop_id": "3201105"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 5,
+   "official_s": 6.3963,
+   "new_s": 0.1796
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fruit Fly Trap Spray",
+    "page": 1,
+    "shop_id": "5491074"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 3.7054,
+   "new_s": 0.0381
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "New Original WH-55B Bluetooth Voice",
+    "page": 1,
+    "shop_id": "5440810"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 6.8505,
+   "new_s": 0.2635
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "[100 Sheets] Business Form",
+    "page": 1,
+    "shop_id": "2371167"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 9,
+   "official_s": 10.1385,
+   "new_s": 0.1293
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Isuzu D-max Full Sublimation",
+    "page": 1,
+    "shop_id": "2903558"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 9,
+   "official_s": 8.258,
+   "new_s": 0.0982
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "BREMOD 3.0 DARK BROWN",
+    "page": 1,
+    "shop_id": "2391895"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 6.9006,
+   "new_s": 0.2301
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "BAYABAND PRINTED FLIPFLOPS FOR WOMEN",
+    "page": 1,
+    "shop_id": "4917419"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 6.9721,
+   "new_s": 0.1631
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Solar welding mask shield",
+    "page": 1,
+    "shop_id": "3000018"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 3.0546,
+   "new_s": 0.0242
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "JVT RACING GEAR",
+    "page": 1,
+    "shop_id": "4551256"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 1.9867,
+   "new_s": 0.0173
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "(OCEAN SURF)",
+    "page": 1,
+    "shop_id": "1925659"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 8,
+   "official_s": 0.6999,
+   "new_s": 0.0066
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Stickers for Motorcycle",
+    "page": 1,
+    "shop_id": "5332971"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 3.8964,
+   "new_s": 0.088
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "PLUS SIZE TERNO SHORT",
+    "page": 1,
+    "shop_id": "2948385"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 8,
+   "official_s": 10.3314,
+   "new_s": 0.1665
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Dog Food",
+    "page": 1,
+    "shop_id": "5810603"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 6.1897,
+   "new_s": 0.0505
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "VITAMIN B COMPLEX W LE",
+    "page": 1,
+    "shop_id": "3105779"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 12.5624,
+   "new_s": 0.2096
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "Crissa Low",
+    "page": 1,
+    "shop_id": "3457227"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 3.4378,
+   "new_s": 0.0289
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "CHENJIE Plastic Spike Roller",
+    "page": 1,
+    "shop_id": "5588034"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 7.1334,
+   "new_s": 0.0939
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "[9-10kg] High",
+    "page": 1,
+    "shop_id": "281792"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 6.0305,
+   "new_s": 0.1122
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "✅[Lowest Price] - Long Lasting",
+    "page": 1,
+    "shop_id": "4415674"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 4.9933,
+   "new_s": 0.0664
+  },
+  {
+   "cat": "D 店内有货",
+   "path": "/find_product",
+   "params": {
+    "q": "PL-3R Valkyrie Rechargeable",
+    "page": 1,
+    "shop_id": "2416490"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 1.7337,
+   "new_s": 0.0239
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "car seat cover",
+    "page": 2,
+    "shop_id": "2566580"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 6.2801,
+   "new_s": 0.0055
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "toy",
+    "page": 2,
+    "shop_id": "4713289"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.7359,
+   "new_s": 0.0353
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "hair clip",
+    "page": 1,
+    "shop_id": "420665"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.3235,
+   "new_s": 0.0023
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "watch",
+    "page": 1,
+    "shop_id": "3075562"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 1.7839,
+   "new_s": 0.0222
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 1,
+    "shop_id": "2019326"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 6.2881,
+   "new_s": 0.1092
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "cover",
+    "page": 1,
+    "shop_id": "3891188"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.9281,
+   "new_s": 0.0053
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "case",
+    "page": 1,
+    "shop_id": "1816363"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 6.8219,
+   "new_s": 0.0821
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "for",
+    "page": 1,
+    "shop_id": "1710846"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0034,
+   "new_s": 0.002
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "kids",
+    "page": 1,
+    "shop_id": "357282"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 6.1336,
+   "new_s": 0.0729
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "set",
+    "page": 2,
+    "shop_id": "3771995"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.5284,
+   "new_s": 0.0026
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "set",
+    "page": 2,
+    "shop_id": "4200509"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.8476,
+   "new_s": 0.0013
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "1",
+    "page": 1,
+    "shop_id": "3036872"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 6.9162,
+   "new_s": 0.0042
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 2,
+    "shop_id": "1999008"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 8.719,
+   "new_s": 0.0039
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "watch",
+    "page": 2,
+    "shop_id": "1806832"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 2.5668,
+   "new_s": 0.0044
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "mini",
+    "page": 1,
+    "shop_id": "5368386"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 6.1362,
+   "new_s": 0.0609
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "set",
+    "page": 1,
+    "shop_id": "3363746"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.7516,
+   "new_s": 0.0032
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "wireless bluetooth earphones",
+    "page": 2,
+    "shop_id": "1823443"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.1434,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "stainless steel water bottle",
+    "page": 2,
+    "shop_id": "3821256"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.521,
+   "new_s": 0.1241
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "black",
+    "page": 1,
+    "shop_id": "2912703"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 6.0811,
+   "new_s": 0.1768
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "bag",
+    "page": 1,
+    "shop_id": "1852485"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 6.0515,
+   "new_s": 0.0046
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "kids",
+    "page": 1,
+    "shop_id": "1934217"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.0376,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "wireless bluetooth earphones",
+    "page": 1,
+    "shop_id": "2616401"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.6604,
+   "new_s": 0.0011
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "hair clip",
+    "page": 1,
+    "shop_id": "509630"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 4,
+   "official_s": 4.1514,
+   "new_s": 0.0011
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "mini",
+    "page": 1,
+    "shop_id": "478887"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.9632,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "D 店内泛词",
+   "path": "/find_product",
+   "params": {
+    "q": "bag",
+    "page": 2,
+    "shop_id": "2825087"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.2536,
+   "new_s": 0.0029
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "NON-STICK TITANIUM STEEL PAN",
+    "page": 1,
+    "shop_id": "2566580"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.4751,
+   "new_s": 0.0015
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "（Lao Lins",
+    "page": 1,
+    "shop_id": "4713289"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0208,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Abdominal Binder 10x52inches",
+    "page": 1,
+    "shop_id": "420665"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.267,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "DazHom BQI Glue-free False",
+    "page": 1,
+    "shop_id": "3075562"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.9739,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "AdoreFit Natural",
+    "page": 1,
+    "shop_id": "2019326"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 2.9571,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fathers day gift garland",
+    "page": 1,
+    "shop_id": "3891188"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.758,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fashion High Quality Women",
+    "page": 1,
+    "shop_id": "1816363"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.2096,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Replacement Foam Ear Pads Cushions",
+    "page": 1,
+    "shop_id": "1710846"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.2142,
+   "new_s": 0.001
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "RJ45 Plus DC Power Extension",
+    "page": 1,
+    "shop_id": "357282"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 5.707,
+   "new_s": 0.0016
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "YACHT Outdoor Household Animal Control",
+    "page": 1,
+    "shop_id": "3771995"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.6569,
+   "new_s": 0.0011
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Cute Zipper Sanrio Silicone Character",
+    "page": 1,
+    "shop_id": "4200509"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.9024,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Pen Control Training",
+    "page": 1,
+    "shop_id": "3036872"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.2276,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "OLYMPIA ELECTRONIC CASH REGISTER",
+    "page": 1,
+    "shop_id": "1999008"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.8552,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Handmade Hardbound",
+    "page": 1,
+    "shop_id": "1806832"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.5115,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fuel Tank Cover for Truck",
+    "page": 1,
+    "shop_id": "5368386"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.1497,
+   "new_s": 0.0024
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "FREEZE DRIED MINI",
+    "page": 1,
+    "shop_id": "3363746"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.0014,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Speed 100Pcs Set Double",
+    "page": 1,
+    "shop_id": "1823443"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.0324,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "ISSEY MIYAKE",
+    "page": 1,
+    "shop_id": "3821256"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0197,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "LC Fashion",
+    "page": 1,
+    "shop_id": "2912703"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.9684,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Tail Light",
+    "page": 1,
+    "shop_id": "1852485"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 3.9934,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "ORIGINAL PINOY PANDIKIT 100pesos",
+    "page": 1,
+    "shop_id": "1934217"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.5316,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Aisikai 250A 300A 4P",
+    "page": 1,
+    "shop_id": "2616401"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0551,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Original Natural Azurite",
+    "page": 1,
+    "shop_id": "509630"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.8006,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "DELETERIOUS66DE1 Mini Shrapnel",
+    "page": 1,
+    "shop_id": "478887"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.4443,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "LUXUIRIA Lemongrass 1",
+    "page": 1,
+    "shop_id": "2825087"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.5207,
+   "new_s": 0.0013
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Fuguiniao Outdoor NEW Swat Boots",
+    "page": 1,
+    "shop_id": "340237"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 5.4984,
+   "new_s": 0.0016
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "COIDO AIR COMPRESSOR TIRE",
+    "page": 1,
+    "shop_id": "5758712"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 3.2485,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Haakaa Nail Trimmer",
+    "page": 1,
+    "shop_id": "359615"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 1.3279,
+   "new_s": 0.001
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Silca BOA MATTONE Waterproof YKK",
+    "page": 1,
+    "shop_id": "376672"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 4.8924,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "E 店内无货",
+   "path": "/find_product",
+   "params": {
+    "q": "Plus size",
+    "page": 1,
+    "shop_id": "3259062"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 4.99,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "E 店铺不存在",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 1,
+    "shop_id": "999999999999"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 6.3852,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "E 店铺不存在",
+   "path": "/find_product",
+   "params": {
+    "q": "mini",
+    "page": 1,
+    "shop_id": "0"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.6984,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "E 店铺不存在",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 1,
+    "shop_id": "abc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.8563,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "E 店铺不存在",
+   "path": "/find_product",
+   "params": {
+    "q": "Allicas Stick-type Ballpens",
+    "page": 1,
+    "shop_id": " "
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.8126,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "E 店铺为空串",
+   "path": "/find_product",
+   "params": {
+    "q": "4pcs Motorcycle Turn",
+    "page": 1,
+    "shop_id": ""
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.9689,
+   "new_s": 0.003
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Water Drop Hair Clip Angry Emoji",
+    "page": 2,
+    "sort": "order",
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.0488,
+   "new_s": 0.009
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Water Drop Hair Clip Angry Emoji",
+    "page": 3,
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5688,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "ZJW Nylon",
+    "page": 5,
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.8625,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "BIBLIO Simple Versatile Plush Keychain Pendant",
+    "page": 1,
+    "sort": "order",
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.534,
+   "new_s": 0.0633
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "mini",
+    "page": 3,
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6364,
+   "new_s": 0.0011
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "JUICE CONTAINER /",
+    "page": 1,
+    "sort": "order",
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.516,
+   "new_s": 0.0042
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "【NEW】Kojima Sakura Pet",
+    "page": 4,
+    "sort": "priceasc",
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8744,
+   "new_s": 0.006
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 5,
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7961,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "black",
+    "page": 1,
+    "sort": "priceasc",
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8814,
+   "new_s": 0.0011
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Hyundai Platinum Gold DM-8000 Hyper-Gardioid",
+    "page": 3,
+    "sort": "priceasc",
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5574,
+   "new_s": 0.0052
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Kemei Professional Barber Hair Clippers",
+    "page": 4,
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.2609,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "5 Pack Hi-Ho",
+    "page": 2,
+    "sort": "priceasc",
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5138,
+   "new_s": 0.0074
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Couple Family Blessed",
+    "page": 4,
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.4129,
+   "new_s": 0.0025
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Nail Gel",
+    "page": 2,
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.6843,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "1",
+    "page": 4,
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5717,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "watch",
+    "page": 2,
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.4358,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "LED Digital",
+    "page": 2,
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5327,
+   "new_s": 0.0017
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Natural False Eyelashes",
+    "page": 4,
+    "sort": "pricedesc",
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.0906,
+   "new_s": 0.001
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "car seat cover",
+    "page": 3,
+    "sort": "foo"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5345,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "cover",
+    "page": 5,
+    "sort": "foo"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4672,
+   "new_s": 0.0006
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 5,
+    "sort": "foo"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5407,
+   "new_s": 0.0023
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 4,
+    "sort": "foo",
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.501,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 4,
+    "sort": "foo",
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.8091,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Radiator Reservoir",
+    "page": 5,
+    "sort": "foo",
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.1204,
+   "new_s": 0.0028
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Hyundai Platinum",
+    "page": 1,
+    "sort": "",
+    "price": "0-100"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.22,
+   "new_s": 0.0033
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Right Angle Clamp Woodworking Carpenter Quick",
+    "page": 2,
+    "sort": ""
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.9013,
+   "new_s": 0.0027
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 2,
+    "sort": ""
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.6002,
+   "new_s": 0.0028
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "100% ORIGINAL (BMRS BUNDLE NIACINAMIDE SOAP",
+    "page": 5,
+    "sort": "",
+    "price": "1000-"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7632,
+   "new_s": 0.1203
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "Womens Mid-Calf Socks Korean College",
+    "page": 3,
+    "sort": "",
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.2801,
+   "new_s": 0.0072
+  },
+  {
+   "cat": "F 排序",
+   "path": "/find_product",
+   "params": {
+    "q": "【Shockproof】Case For vivo Y51",
+    "page": 4,
+    "sort": "",
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.1206,
+   "new_s": 0.0064
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "(40 grams) Premium Snowflakes",
+    "page": 1,
+    "shop_id": "5388009",
+    "price": "100-",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 4.3598,
+   "new_s": 0.0882
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "dress",
+    "page": 1,
+    "shop_id": "3250448",
+    "price": "0-1000"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 1.7054,
+   "new_s": 0.0228
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "Divoom Cyberbag Black",
+    "page": 1,
+    "shop_id": "262593",
+    "service": "COD",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 4.6576,
+   "new_s": 0.1699
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 1,
+    "shop_id": "2226257",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.8985,
+   "new_s": 0.001
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "【Big savings】 Talkies",
+    "page": 2,
+    "shop_id": "628774",
+    "price": "100-",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.4136,
+   "new_s": 0.045
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 2,
+    "shop_id": "11574",
+    "price": "-500",
+    "service": "COD",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.6123,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "case",
+    "page": 1,
+    "shop_id": "497235",
+    "service": "freeShipping"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.8498,
+   "new_s": 0.002
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "women dress summer",
+    "page": 2,
+    "shop_id": "1769886",
+    "price": "-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 7.9559,
+   "new_s": 0.1354
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "women dress summer",
+    "page": 1,
+    "shop_id": "3103218",
+    "price": "0-1000",
+    "service": "COD",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.379,
+   "new_s": 0.0025
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "case",
+    "page": 1,
+    "shop_id": "5624487",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 13.2427,
+   "new_s": 0.0113
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 2,
+    "shop_id": "2566580",
+    "price": "-500",
+    "service": "COD",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 7.9008,
+   "new_s": 0.0035
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 1,
+    "shop_id": "4713289",
+    "price": "0-1000",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.3002,
+   "new_s": 0.0029
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "Haakaa Silicone Baby",
+    "page": 2,
+    "shop_id": "420665",
+    "price": "0-1000",
+    "service": "official,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 7.4105,
+   "new_s": 0.0908
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "COIDO AIR COMPRESSOR TIRE",
+    "page": 2,
+    "shop_id": "3075562",
+    "price": "100-",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.6458,
+   "new_s": 0.0027
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "case",
+    "page": 2,
+    "shop_id": "2019326",
+    "service": "official,COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.9601,
+   "new_s": 0.0024
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "LUXUIRIA Eucalyptus 1 Liter Hydrosol",
+    "page": 1,
+    "shop_id": "3891188",
+    "price": "0-1000"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 5.3932,
+   "new_s": 0.141
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "women dress summer",
+    "page": 1,
+    "shop_id": "1816363",
+    "price": "0-1000",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 5.3663,
+   "new_s": 0.0025
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "led light",
+    "page": 1,
+    "shop_id": "1710846",
+    "price": "-500",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.7273,
+   "new_s": 0.0028
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "dress",
+    "page": 1,
+    "shop_id": "357282",
+    "price": "0-1000",
+    "service": "official,COD",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 1.5904,
+   "new_s": 0.0011
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "case",
+    "page": 2,
+    "shop_id": "3771995",
+    "price": "-500",
+    "service": "COD",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 5.4251,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "dress",
+    "page": 2,
+    "shop_id": "4200509",
+    "service": "COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 1.6674,
+   "new_s": 0.0006
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "LC Fashion Cycling Short Stretchable",
+    "page": 2,
+    "shop_id": "3036872",
+    "price": "0-1000"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.9327,
+   "new_s": 0.114
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "ISSEY MIYAKE LEau dIssey Solar",
+    "page": 1,
+    "shop_id": "1999008",
+    "price": "-500",
+    "service": "freeShipping",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.9044,
+   "new_s": 0.0112
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "Speed Wooden",
+    "page": 2,
+    "shop_id": "1806832",
+    "service": "official,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 2.2606,
+   "new_s": 0.0338
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "dress",
+    "page": 1,
+    "shop_id": "5368386",
+    "service": "official,COD"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 1.5464,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "Zozo ✨Ready Stock✨ Real Jadeite Natural",
+    "page": 1,
+    "price": "100-500",
+    "service": "freeShipping",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.5093,
+   "new_s": 0.0076
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "new 2023",
+    "page": 2,
+    "price": "1000-",
+    "service": "freeShipping,COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.3459,
+   "new_s": 0.1015
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "new design phone",
+    "page": 5,
+    "price": "0-100",
+    "service": "COD",
+    "sort": "priceasc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.9259,
+   "new_s": 0.0094
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "car seat cover",
+    "page": 5,
+    "price": "0-100",
+    "service": "COD",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.2773,
+   "new_s": 0.0013
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "Beauty Vault Rejuvenating BIG TONER (With",
+    "page": 1,
+    "price": "500-100",
+    "service": "official,flashsale",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 3.222,
+   "new_s": 0.0516
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "toy",
+    "page": 1,
+    "price": "1000-",
+    "service": "COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7353,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "phone case",
+    "page": 2,
+    "price": "0-100",
+    "service": "freeShipping,COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.9581,
+   "new_s": 0.001
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "Brand New Steering",
+    "page": 1,
+    "price": "0-100",
+    "service": "COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.4962,
+   "new_s": 0.106
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "case",
+    "page": 5,
+    "price": "1000-",
+    "service": "official",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.0137,
+   "new_s": 0.0011
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "CLUTCH HUB SET YAMAHA SNIPER",
+    "page": 1,
+    "price": "500-100",
+    "service": "flashsale",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.4753,
+   "new_s": 0.127
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "t shirt",
+    "page": 5,
+    "price": "500-100",
+    "service": "freeShipping,COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 4.191,
+   "new_s": 0.0638
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "DEKES Feed pellet machine Pelletizer",
+    "page": 5,
+    "price": "-300",
+    "service": "official,flashsale",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.9151,
+   "new_s": 0.0045
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "t shirt",
+    "page": 5,
+    "price": "1000-",
+    "service": "COD",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5505,
+   "new_s": 0.0009
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "2 pcs",
+    "page": 5,
+    "price": "50-50.5",
+    "service": "official",
+    "sort": "order"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.7118,
+   "new_s": 0.131
+  },
+  {
+   "cat": "G 组合",
+   "path": "/find_product",
+   "params": {
+    "q": "RCB Dual",
+    "page": 5,
+    "price": "0-100",
+    "service": "freeShipping,COD",
+    "sort": "pricedesc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.7963,
+   "new_s": 0.0207
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "Miniature Imitation Latte Coffee Magnet Decorative",
+    "page": "0"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0007,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "Original Dial Spring Water and Gold",
+    "page": "6"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0004,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "Portable Folding Badminton Net Rack Tennis",
+    "page": "abc"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0003,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "RRJ Mens Basic Denim Regular Fitting",
+    "page": ""
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0003,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "Bicycle Water Bottle",
+    "page": "01"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.859,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "COLOR OF THE YEAR",
+    "page": " 1"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0005,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "Grosgrain Ribbon High",
+    "page": "1.0"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0003,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "bnesos Stationary School Supplies #JN-600",
+    "page": "-1"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0004,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "H 页码边界",
+   "path": "/find_product",
+   "params": {
+    "q": "Nutri Blender with Powerful",
+    "page": "１"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.2013,
+   "new_s": 0.0015
+  },
+  {
+   "cat": "H 页码特殊写法",
+   "path": "/find_product",
+   "params": {
+    "q": "Moose Gear",
+    "page": "01"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.2852,
+   "new_s": 0.001
+  },
+  {
+   "cat": "H 页码特殊写法",
+   "path": "/find_product",
+   "params": {
+    "q": "(JKJUUYDHGGDRSBM) Portable",
+    "page": "0000000001"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.5069,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "H 页码特殊写法",
+   "path": "/find_product",
+   "params": {
+    "q": "New Product! Clinique",
+    "page": "0000000006"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0005,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "H 页码特殊写法",
+   "path": "/find_product",
+   "params": {
+    "q": "Handbrake Brake",
+    "page": "٣"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.3107,
+   "new_s": 0.001
+  },
+  {
+   "cat": "H 页码特殊写法",
+   "path": "/find_product",
+   "params": {
+    "q": "Nike Mens Air Max",
+    "page": "1٣"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0005,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "H 页码特殊写法",
+   "path": "/find_product",
+   "params": {
+    "q": "Couple Family",
+    "page": "２"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.4071,
+   "new_s": 0.0012
+  },
+  {
+   "cat": "H 页码应报错",
+   "path": "/find_product",
+   "params": {
+    "q": "Portable Folding Badminton Net Rack Tennis",
+    "page": "²"
+   },
+   "ok": true,
+   "official_status": 500,
+   "new_status": 500,
+   "n_items": null,
+   "official_s": 0.0037,
+   "new_s": 0.0043
+  },
+  {
+   "cat": "H 页码应报错",
+   "path": "/find_product",
+   "params": {
+    "q": "（Fast Delivery）2/3/4/5 Inch",
+    "page": "1²"
+   },
+   "ok": true,
+   "official_status": 500,
+   "new_status": 500,
+   "n_items": null,
+   "official_s": 0.0005,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "H 页码应报错",
+   "path": "/find_product",
+   "params": {
+    "q": "DUZ Building Blocks",
+    "page": "①"
+   },
+   "ok": true,
+   "official_status": 500,
+   "new_status": 500,
+   "n_items": null,
+   "official_s": 0.0006,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "H 缺页码",
+   "path": "/find_product",
+   "params": {
+    "q": "Chiffon Wide-Leg Pants for"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0003,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "H 缺查询词",
+   "path": "/find_product",
+   "params": {
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 500,
+   "new_status": 500,
+   "n_items": null,
+   "official_s": 0.0035,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0005,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "the and of",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0005,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "g1/2",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.78,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "50% off",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.4907,
+   "new_s": 0.0015
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "a&b=c",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7887,
+   "new_s": 0.0021
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "女 dress",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 0.7228,
+   "new_s": 0.0014
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "\"phone case\"",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7556,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "phone-case",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6109,
+   "new_s": 0.0022
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "AND OR NOT",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0007,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "title:phone",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0009,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "(case)",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.6457,
+   "new_s": 0.0016
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.001,
+   "new_s": 0.0008
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "Looking for oil-based crayons, preferably the junior artist set with 50 shades.\n\nMy budget is only `425`, but I have a voucher with the following rules:\n1. The voucher applies to all products.\n2. It is valid only when the total price of the products exceeds `170`.\n3. It provides a fixed discount of `34`.",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7069,
+   "new_s": 0.0147
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "Find a shop that offers these items: (1) A battery spring contact plate in color option 04; (2) A set of 100 double rubber plugs for glasses, priced between 75 and 95 pesos; (3) A metal pipe tap tool in g1/2 color, with free shipping, cash on delivery, and a price from 55 to 66 pesos; (4) A wooden sword stand in a2 color, made of brass chrome, with a plaid design, available through LazMall and costing more than 1 peso. The shop should sell all these products.",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 1.7981,
+   "new_s": 0.0358
+  },
+  {
+   "cat": "H 特殊查询词",
+   "path": "/find_product",
+   "params": {
+    "q": "Show me women's jeans in size eu:30 with a baggy fit, high waist, made of denim, plain design, and priced above 114 PHP.",
+    "page": 1
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 2.119,
+   "new_s": 0.0118
+  },
+  {
+   "cat": "H 长查询+价格",
+   "path": "/find_product",
+   "params": {
+    "q": "Looking for a shop that offers these items: First, a men's leather business casual belt in brown, size waist 44, made of leather, with a simple pattern and a relaxed style. Second, a tactical belt for men from China, one size fits all, in army green, with a plain design, crafted from canvas, and available with a LazFlash deal. Third, a leather belt suitable for both men and women, size waist 33, in coffee brown, featuring a plain look, made of leather, casual style, and priced above 24 pesos. Lastly, a pure leather belt for men, size waist 38, in black, casual style, made of leather, and costs more than 42 pesos. Please show shops that sell all these types of belts.",
+    "page": 1,
+    "price": "100-500"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 10,
+   "official_s": 6.0164,
+   "new_s": 0.337
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "591486855,4410867766,2155232803"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0041,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "5113553158,4063980166,4246274786"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0015,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "2402613989,3548752288,4376265856"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0012,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "2966226187,4887119414,5067792218"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.001,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4644530785,3350592664,5061956159"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0009,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4350221307,4916453620,3998309982"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.001,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "5118635161,262072305,4923715287"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0009,
+   "new_s": 0.0015
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "3384055397,3276108472,4830625310"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0008,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "2724987068,3375647714,3208112659"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0011,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4772759631,3751077847,4360840584"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0012,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "123249991,4113989812,3036882183"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0011,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4820574599,5013768817,744842285"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0011,
+   "new_s": 0.0007
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4700563765,4146179170,4656986397"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0012,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4430454763,2584247767,5088726186"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0011,
+   "new_s": 0.0004
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "3755560126,4463006931,3469779815"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0012,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4689302202,5088309584,4110807075"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0009,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "3552553721,4155171655,4033836037"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0008,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "5029112587,4977629054,4127815776"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0007,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "4777015519,4828802827,3018975357"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0009,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "3900972059,276968884,4454447471"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 3,
+   "official_s": 0.0012,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "0"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0081,
+   "new_s": 0.0005
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "nope"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0009,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "591486855,nope,4410867766"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 0.0006,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "591486855,591486855"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 2,
+   "official_s": 0.0004,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": "591486855,"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 1,
+   "official_s": 0.0003,
+   "new_s": 0.0003
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": ","
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0006,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": ""
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0003,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "I 看详情边界",
+   "path": "/view_product_information",
+   "params": {
+    "product_ids": " 591486855"
+   },
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": 0,
+   "official_s": 0.0003,
+   "new_s": 0.0002
+  },
+  {
+   "cat": "I 缺参数",
+   "path": "/view_product_information",
+   "params": {},
+   "ok": true,
+   "official_status": 500,
+   "new_status": 500,
+   "n_items": null,
+   "official_s": 0.0026,
+   "new_s": 0.0006
+  },
+  {
+   "cat": "J 首页",
+   "path": "/",
+   "params": null,
+   "ok": true,
+   "official_status": 200,
+   "new_status": 200,
+   "n_items": null,
+   "official_s": 0.0004,
+   "new_s": 0.0004
+  }
+ ]
+}

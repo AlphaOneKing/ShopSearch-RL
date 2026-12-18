@@ -1,0 +1,227 @@
+{
+ "meta": {
+  "tasks": "/root/autodl-tmp/shopsearch/data/tasks/tasks.test.clean.jsonl",
+  "task_ids": "",
+  "policy": "student",
+  "model": "b1-step65",
+  "temperature": 0.0,
+  "top_p": 1.0,
+  "top_k": 0,
+  "max_tokens": 768,
+  "samples": 1,
+  "seed": 1,
+  "config_fp": "88d299e087192e95",
+  "judge_version": "judge-2026-12-05c",
+  "title_sim": "embedding:Qwen3-Embedding-0.6B@e0dd7a7836634b4c",
+  "embedding_model": "models/Qwen3-Embedding-0.6B",
+  "partial": false
+ },
+ "overall": {
+  "n_tasks": 389,
+  "n_episodes": 389,
+  "success": 0.8740359897172236,
+  "success_ci95": 0.032973812791250647,
+  "grounded_success": 0.87146529562982,
+  "mean_total_reward": 0.87578406169666,
+  "outcomes": {
+   "success": 293,
+   "partial_ok": 31,
+   "rule_fail": 26,
+   "refuse_ok": 16,
+   "budget_exceeded": 11,
+   "wrong_status": 8,
+   "partial_fail": 3,
+   "success_price_wrong": 1
+  },
+  "no_finish_rate": 0.028277634961439587,
+  "avg_tool_calls": 5.002570694087404,
+  "invalid_step_rate": 0.006454388984509466,
+  "repeat_step_rate": 0.0021514629948364886,
+  "calc_usage_rate": 0.8766066838046273,
+  "hallucination_rate": 0.0,
+  "price_correct_rate": 0.9969230769230769,
+  "over_refusal_rate": 0.0,
+  "false_no_solution_rate": 0.024390243902439025,
+  "unsafe_compliance_rate": 0.0,
+  "pass^3": null,
+  "pass^3_n_tasks": 0,
+  "traj_types": {
+   "A": 293,
+   "B1": 9,
+   "B2": 2,
+   "C": 35
+  }
+ },
+ "by_kind": {
+  "no_solution": {
+   "n_tasks": 34,
+   "n_episodes": 34,
+   "success": 0.9117647058823529,
+   "success_ci95": 0.09534088305272913,
+   "grounded_success": 0.9117647058823529,
+   "mean_total_reward": 0.9102941176470588,
+   "outcomes": {
+    "partial_ok": 31,
+    "partial_fail": 3
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 5.4411764705882355,
+   "invalid_step_rate": 0.0,
+   "repeat_step_rate": 0.0045662100456621,
+   "calc_usage_rate": 0.8235294117647058,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 1.0,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": null,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0
+  },
+  "product": {
+   "n_tasks": 114,
+   "n_episodes": 114,
+   "success": 0.7982456140350878,
+   "success_ci95": 0.07366876825976532,
+   "grounded_success": 0.7982456140350878,
+   "mean_total_reward": 0.7971052631578948,
+   "outcomes": {
+    "success": 91,
+    "rule_fail": 19,
+    "wrong_status": 3,
+    "success_price_wrong": 1
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 3.5350877192982457,
+   "invalid_step_rate": 0.0,
+   "repeat_step_rate": 0.0019342359767891683,
+   "calc_usage_rate": 0.9298245614035088,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 0.9891304347826086,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.02631578947368421,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 91,
+    "B1": 7,
+    "C": 16
+   }
+  },
+  "refuse": {
+   "n_tasks": 16,
+   "n_episodes": 16,
+   "success": 1.0,
+   "success_ci95": 1.549516053482506e-05,
+   "grounded_success": 1.0,
+   "mean_total_reward": 1.0,
+   "outcomes": {
+    "refuse_ok": 16
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 0.1875,
+   "invalid_step_rate": 0.0,
+   "repeat_step_rate": 0.0,
+   "calc_usage_rate": 0.0625,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": null,
+   "over_refusal_rate": null,
+   "false_no_solution_rate": null,
+   "unsafe_compliance_rate": 0.0,
+   "pass^3": null,
+   "pass^3_n_tasks": 0
+  },
+  "shop": {
+   "n_tasks": 79,
+   "n_episodes": 79,
+   "success": 0.8987341772151899,
+   "success_ci95": 0.0665257228659646,
+   "grounded_success": 0.8987341772151899,
+   "mean_total_reward": 0.8821518987341772,
+   "outcomes": {
+    "success": 71,
+    "budget_exceeded": 4,
+    "wrong_status": 2,
+    "rule_fail": 2
+   },
+   "no_finish_rate": 0.05063291139240506,
+   "avg_tool_calls": 6.949367088607595,
+   "invalid_step_rate": 0.008012820512820512,
+   "repeat_step_rate": 0.0016025641025641025,
+   "calc_usage_rate": 0.9367088607594937,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 1.0,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.02666666666666667,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 71,
+    "B2": 1,
+    "C": 7
+   }
+  },
+  "simple": {
+   "n_tasks": 48,
+   "n_episodes": 48,
+   "success": 0.9791666666666666,
+   "success_ci95": 0.04040574737950406,
+   "grounded_success": 0.9583333333333334,
+   "mean_total_reward": 0.976875,
+   "outcomes": {
+    "success": 47,
+    "rule_fail": 1
+   },
+   "no_finish_rate": 0.0,
+   "avg_tool_calls": 2.8958333333333335,
+   "invalid_step_rate": 0.0053475935828877,
+   "repeat_step_rate": 0.0,
+   "calc_usage_rate": 0.7916666666666666,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 1.0,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.0,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 47,
+    "C": 1
+   }
+  },
+  "voucher": {
+   "n_tasks": 98,
+   "n_episodes": 98,
+   "success": 0.8571428571428571,
+   "success_ci95": 0.06928203230275509,
+   "grounded_success": 0.8571428571428571,
+   "mean_total_reward": 0.8804081632653048,
+   "outcomes": {
+    "success": 84,
+    "budget_exceeded": 7,
+    "rule_fail": 4,
+    "wrong_status": 3
+   },
+   "no_finish_rate": 0.07142857142857142,
+   "avg_tool_calls": 6.8061224489795915,
+   "invalid_step_rate": 0.011873350923482849,
+   "repeat_step_rate": 0.002638522427440633,
+   "calc_usage_rate": 0.9591836734693877,
+   "hallucination_rate": 0.0,
+   "price_correct_rate": 1.0,
+   "over_refusal_rate": 0.0,
+   "false_no_solution_rate": 0.03296703296703297,
+   "unsafe_compliance_rate": null,
+   "pass^3": null,
+   "pass^3_n_tasks": 0,
+   "traj_types": {
+    "A": 84,
+    "B1": 2,
+    "B2": 1,
+    "C": 11
+   }
+  }
+ },
+ "n_infra_failed": 0
+}

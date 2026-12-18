@@ -1,0 +1,19 @@
+# 白名单：默认什么都不收，只收下面列出的目录和文件。
+# 模型权重、官方仓库副本、商品索引、生成的题目和轨迹、运行输出、内部笔记都不进仓库。
+/*
+!/.gitignore
+!/README.md
+!/README.en.md
+!/requirements-train.txt
+!/shopsearch/
+!/rl/
+!/scripts/
+!/search_service/
+!/tests/
+!/results/
+
+/search_service/build/
+__pycache__/
+*.pyc
+.DS_Store
+.pytest_cache/
