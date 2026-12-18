@@ -810,6 +810,10 @@ def test_sft_launcher_never_deletes_existing_checkpoints(tmp_path):
     """早先的启动脚本会把没有完成标记的权重目录当成半成品直接删掉——旧版脚本存的完整权重也没有标记。"""
     if not shutil.which("bash"):
         pytest.skip("需要 bash")
+    # 启动脚本先检查训练样本在不在；样本不随仓库发布，没有时它走不到"已有权重目录"那一步
+    if not all(os.path.getsize(os.path.join(ROOT, d, "sft.jsonl")) > 0 if os.path.exists(os.path.join(ROOT, d, "sft.jsonl")) else False
+               for d in ("data/teacher", "data/teacher_topup")):
+        pytest.skip("本机没有训练样本 data/teacher/sft.jsonl")
     model = tmp_path / "model"
     model.mkdir()
     (model / "config.json").write_text("{}")
